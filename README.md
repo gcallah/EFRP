@@ -7,7 +7,7 @@ Live site: https://gcallah.github.io/EFRP/
 
 ## Building the site
 
-There is nothing to build: the site is hand-written static HTML, served by
+The site is static HTML, mostly hand-written (one page is generated, see below), served by
 GitHub Pages from the root of the `main` branch.
 
 - `index.html`: the promo page (cover, praise, description, contents, author, reviews).
