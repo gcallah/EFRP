@@ -18,6 +18,8 @@ GitHub Pages from the root of the `main` branch.
 - `style.css`: all colours, fonts and widths are defined once in `:root`. The theme
   takes its look from the book's cover: ochre, cream and orange bands, a brick-red stripe
   and the running figures.
+- `graphics/og-image.png`: the 1200×630 link-preview (Open Graph) image, rendered from
+  `bin/og-image.html` by `bin/make_og_image.sh` (headless Chrome).
 - `graphics/`: `cover.gif` is the published front cover. `runners.png`, `runners-light.png`
   and `favicon.png` were cut from the cover proof (`GeneBook_1_c2.pdf`).
 

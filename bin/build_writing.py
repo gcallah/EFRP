@@ -103,6 +103,16 @@ def main():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Other economic writing by Gene Callahan · Economics for Real People</title>
 <meta name="description" content="Articles, essays and reviews on economics by Gene Callahan, author of Economics for Real People.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Economics for Real People">
+<meta property="og:title" content="Other economic writing by Gene Callahan">
+<meta property="og:description" content="Articles, essays and reviews on economics by Gene Callahan, author of Economics for Real People.">
+<meta property="og:url" content="https://gcallah.github.io/EFRP/writing.html">
+<meta property="og:image" content="https://gcallah.github.io/EFRP/graphics/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Economics for Real People by Gene Callahan: the cover, in ochre, cream and orange bands with three running figures">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="graphics/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

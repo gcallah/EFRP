@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- Source for graphics/og-image.png, the 1200x630 link-preview image.
+     Regenerate with bin/make_og_image.sh. Colours and fonts come from style.css. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../style.css">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  .og { position: relative; width: 1200px; height: 630px; color: var(--ink);
+        background: linear-gradient(to bottom,
+          var(--ochre) 0 36%, var(--cream) 36% 84%, var(--orange) 84% 100%); }
+  .og::after { content: ""; position: absolute; inset: 0 0 0 auto; width: 90px; background: var(--brick); }
+  .og .text { position: absolute; left: 70px; top: 58px; width: 640px; }
+  .og .runners { width: 300px; display: block; margin-bottom: 26px; }
+  .og h1 { font-family: var(--display); font-weight: 300; font-size: 92px; line-height: 0.95; margin: 0; }
+  .og .subtitle { font-family: var(--sans); font-style: italic; font-size: 30px; margin: 12px 0 0; }
+  .og .author { font-family: var(--sans); font-weight: 700; font-size: 32px; margin: 26px 0 0; }
+  .og .cover { position: absolute; right: 150px; top: 115px; width: 264px; height: 400px;
+               box-shadow: 0 14px 36px rgba(35, 31, 32, 0.4); border-radius: var(--radius); }
+</style>
+</head>
+<body>
+<div class="og">
+  <div class="text">
+    <img class="runners" src="../graphics/runners.png" alt="">
+    <h1>Economics for Real&nbsp;People</h1>
+    <p class="subtitle">An Introduction to the Austrian School</p>
+    <p class="author">Gene Callahan</p>
+  </div>
+  <img class="cover" src="../graphics/cover.gif" alt="">
+</div>
+</body>
+</html>
